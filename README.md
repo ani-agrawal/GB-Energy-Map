@@ -1,10 +1,10 @@
 # GB Energy Map
 
 Interactive map of Great Britain's electricity grid — generators, Grid Supply
-Points, and half-hourly demand and generation flows across 510 days
-(1 Jan 2025 – 25 May 2026).
+Points, and half-hourly demand and generation flows across 551 days
+(1 Jan 2025 – 5 Jul 2026).
 
-## [Download the map (zip, ~96 MB)](https://github.com/ani-agrawal/GB-Energy-Map/releases/latest/download/GB-Energy-Map.zip)
+## [Download the map (zip, ~95 MB)](https://github.com/ani-agrawal/GB-Energy-Map/releases/latest/download/GB-Energy-Map.zip)
 
 Unzip it, then follow **Running the map** below.
 
@@ -33,11 +33,11 @@ stop. An internet connection is needed for the background map tiles.
 
 ## Features
 
-- 577 generators, 534 of them plotted by fuel type (wind, CCGT, nuclear,
-  solar, battery, etc.)
+- 577 generators, 534 of them plotted by fuel type (wind, CCGT,
+  nuclear, solar, battery, etc.)
 - 336 GSP regions with merged boundary polygons aligned to Elexon settlement
 - Search bar covering GSPs, GSP groups, and all BM Units — physical sites zoom
-  and highlight; ~1,000 virtual/trading units are listed for lookup
+  and highlight; ~1000 virtual/trading units are listed for lookup
 - **Demand** — half-hourly per-GSP net flow choropleth with date picker and
   playback; red = net import, blue = net export. Click any GSP for daily
   totals, the current settlement-period breakdown, and a demand sparkline
